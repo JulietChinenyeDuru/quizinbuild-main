@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+       <meta charset="UTF-8" />
+       <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+       <link rel="stylesheet" href="style.css" />
+       <title>Document</title>
+</head>
+
+<body>
+       <div class="holder" id="holder">
+           <h1 class="center">RAD5 Quizzer 1.0 <small class="right">Point : <span id="point">0</span></small></h1>
+           <p class="center" id="question"></p>
+           <div class="center">
+               <ul>
+                   <li id="option1" onclick="checkAnswer('option1')"></li>
+                   <li id="option2" onclick="checkAnswer('option2')"></li>
+                   <li id="option3" onclick="checkAnswer('option3')"></li>
+                   <li id="option4" onclick="checkAnswer('option4')"></li>
+               </ul>
+           </div>
+           <div>
+               <button class="right" onclick="newQuestion()">Next</button>
+           </div>
+       </div>
+
+       <script src="index.js"></script>
+</body>   
+
+</html>
